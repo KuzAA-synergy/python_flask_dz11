@@ -1,0 +1,19 @@
+/* Центрируем контейнер */
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Меняем шрифт и размер заголовка */
+h1 {
+    font-family: Arial, sans-serif;
+    color: blue;
+    font-size: 3em;
+}
+
+/* Меняем шрифт и размер абзаца */
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.5em;
+    line-height: 1.5;
+}
